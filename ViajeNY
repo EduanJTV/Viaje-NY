@@ -1,0 +1,2418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva York • Invierno 2026–2027 — Guía Visual Interactiva</title>
+    <!-- Tailwind CSS por CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .activity-card {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .activity-card.completed {
+            opacity: 0.68;
+            background-color: #f8fafc;
+        }
+        .activity-card.completed .activity-title {
+            text-decoration: line-through;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-sky-200 selection:text-slate-900">
+
+    <!-- ========================================== -->
+    <!-- ENCABEZADO HERO                            -->
+    <!-- ========================================== -->
+    <header class="relative bg-slate-900 text-white overflow-hidden shadow-xl">
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-sky-900 opacity-95"></div>
+
+        <!-- Ilustración vectorial geométrica sutil de skyline -->
+        <svg class="absolute right-0 top-0 h-full w-2/3 sm:w-1/2 opacity-15 pointer-events-none" viewBox="0 0 420 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="160" width="44" height="200" fill="url(#skylineGrad)"/>
+            <rect x="96" y="105" width="52" height="255" fill="url(#skylineGrad)"/>
+            <rect x="160" y="65" width="40" height="295" fill="url(#skylineGrad)"/>
+            <polygon points="180,10 185,65 175,65" fill="#fbbf24"/>
+            <rect x="212" y="125" width="58" height="235" fill="url(#skylineGrad)"/>
+            <rect x="282" y="85" width="48" height="275" fill="url(#skylineGrad)"/>
+            <rect x="342" y="145" width="60" height="215" fill="url(#skylineGrad)"/>
+            <circle cx="70" cy="70" r="2.5" fill="#38bdf8"/>
+            <circle cx="240" cy="45" r="3" fill="#fbbf24"/>
+            <circle cx="330" cy="40" r="2" fill="#e0f2fe"/>
+            <defs>
+                <linearGradient id="skylineGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8"/>
+                    <stop offset="100%" stop-color="#0f172a"/>
+                </linearGradient>
+            </defs>
+        </svg>
+
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 pt-7 pb-6">
+            <div class="flex flex-wrap items-center gap-2 mb-3.5">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-400/30">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    29 Dic 2026 – 4 Ene 2027
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/20 text-sky-200 border border-sky-400/30">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                    Avianca • PNR BOY8F9
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-800/80 text-slate-200 border border-slate-600/60">
+                    Base: North Bergen, NJ
+                </span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+                <div>
+                    <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                        Nueva York en Invierno (2026–2027)
+                    </h1>
+                    <p class="mt-1.5 text-sm text-slate-300 font-medium">
+                        Viajeros: <span class="text-white font-semibold">Eduan &amp; Velveth</span> + <span class="text-white font-semibold">David &amp; Cesia</span> (4 adultos • 2 parejas)
+                    </p>
+                    <p class="mt-2 text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
+                        Basado en <strong class="text-sky-300">Hoja "CHAT GPT CES"</strong> • 62 paradas programadas • Observatorio Top: <strong class="text-amber-300">SUMMIT One Vanderbilt</strong> • Estimado de actividades: <strong class="text-emerald-300">$379 USD p/p</strong>.
+                    </p>
+                </div>
+                <div class="shrink-0 bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl px-4 py-3 text-center">
+                    <div class="text-xl sm:text-2xl font-extrabold text-amber-400 leading-none">6 Días</div>
+                    <div class="text-[11px] uppercase tracking-wider text-slate-300 mt-1 font-medium">5 Noches Base</div>
+                </div>
+            </div>
+
+            <!-- Barra de progreso general del viaje -->
+            <div class="mt-5 bg-slate-800/80 border border-slate-700/80 rounded-2xl p-3.5 sm:p-4">
+                <div class="flex items-center justify-between text-xs sm:text-sm mb-2">
+                    <span class="font-semibold text-slate-200 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Progreso general del itinerario
+                    </span>
+                    <span class="font-bold text-amber-300" id="progress-text">0 de 0 completadas (0%)</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-700 rounded-full overflow-hidden">
+                    <div id="progress-bar" class="h-full bg-gradient-to-r from-sky-500 via-sky-400 to-amber-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <!-- Acciones rápidas: Calendario (.ics) y Respaldo compartido (.json) -->
+                <div class="mt-3.5 pt-3 border-t border-slate-700/70 flex flex-wrap items-center gap-2">
+                    <button
+                        type="button"
+                        onclick="exportToCalendarICS()"
+                        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 transition-all active:scale-95 shadow-sm"
+                    >
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        Descargar Calendario (.ics)
+                    </button>
+                    <button
+                        type="button"
+                        onclick="exportStateJSON()"
+                        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 border border-sky-400/30 transition-all active:scale-95"
+                    >
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                        Exportar respaldo (.json)
+                    </button>
+                    <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-700/80 hover:bg-slate-700 text-slate-200 border border-slate-600 cursor-pointer transition-all active:scale-95">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+                        Importar respaldo
+                        <input type="file" accept=".json,application/json" onchange="importStateJSON(event)" class="hidden">
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- NAVEGACIÓN POR PESTAÑAS (STICKY)           -->
+    <!-- ========================================== -->
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-3" id="tabs-container" role="tablist">
+                <!-- Pestañas renderizadas dinámicamente -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- CONTENIDO PRINCIPAL                        -->
+    <!-- ========================================== -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-6 pb-20" id="main-content">
+        <!-- Se inyecta dinámicamente según la pestaña seleccionada -->
+    </main>
+
+    <!-- ========================================== -->
+    <!-- NOTIFICACIÓN TOAST                         -->
+    <!-- ========================================== -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-sm font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+        <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+        <span id="toast-msg">Guardado</span>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- LÓGICA DE LA APLICACIÓN                    -->
+    <!-- ========================================== -->
+    <script>
+        // ------------------------------------------
+        // 1. DATOS CONFIRMADOS DE VUELO Y HOSPEDAJE
+        // ------------------------------------------
+        const FLIGHT_INFO = {
+            airline: 'Avianca',
+            pnr: 'BOY8F9',
+            passengers: 'Eduan & Velveth (2 adultos, reserva confirmada) — David & Cesia viajan en su propia reserva',
+            fare: 'Light (incluye solo artículo personal; verificar equipaje de mano o documentado)',
+            outbound: 'Martes 29 de diciembre de 2026 — San Pedro Sula (SAP) → Nueva York (JFK) • Salida 8:10 PM',
+            inbound: 'Lunes 4 de enero de 2027 — Nueva York (JFK) → San Pedro Sula (SAP)',
+            totalPaid: '$1,105.74 USD (impuestos incluidos)'
+        };
+
+        const STAY_INFO = {
+            name: 'Home in North Bergen',
+            host: 'Claudia',
+            address: '1715 John F. Kennedy Blvd, North Bergen, NJ 07047',
+            checkIn: 'Martes 29 de diciembre de 2026 — 3:00 PM',
+            checkOut: 'Domingo 3 de enero de 2027 — 11:00 AM',
+            note: 'El hospedaje confirmado ($1,273.95 USD pagados 50/50 entre ambas parejas) está en North Bergen, NJ (~20–25 min en bus NJ Transit a Port Authority / Midtown Manhattan).'
+        };
+
+        // ------------------------------------------
+        // 2. ITINERARIO POR DÍAS
+        //    DÍA 1: INTACTO
+        //    DÍAS 2 AL 6: PESTAÑA "CHAT GPT CES"
+        // ------------------------------------------
+        const ITINERARY = [
+            {
+                id: 'dia1',
+                label: 'Día 1 (Mar 29 Dic)',
+                shortLabel: 'Día 1 • 29 Dic',
+                title: 'Viaje y Vuelo a Nueva York (TGU → SAP → JFK)',
+                subtitle: 'Salida en carro por la mañana desde Tegucigalpa hacia SPS y vuelo con Avianca (PNR: BOY8F9).',
+                zone: 'Tegucigalpa → San Pedro Sula (SAP) → JFK',
+                walkingSummary: {
+                    distance: '0.5 – 1.0 km (0.3 – 0.6 mi)',
+                    steps: '~1,000 – 1,500 pasos',
+                    time: '15–20 min',
+                    level: 'Ligero',
+                    note: 'Principalmente en paradas y terminales del aeropuerto SAP.'
+                },
+                showFlightBanner: 'outbound',
+                activities: [
+                    {
+                        id: 'd1-1',
+                        time: '09:00 AM',
+                        duration: '15–25 min',
+                        name: 'Salida de Tegucigalpa hacia San Pedro Sula',
+                        zone: 'Tegucigalpa, HN',
+                        address: 'Punto de encuentro: Col. Minitas (casa de Eduan y Velveth)',
+                        category: 'Logística/Vuelo',
+                        indoor: false,
+                        cost: 'Combustible compartido',
+                        description: 'David y Cesia llegan a la casa de Eduan y Velveth en Col. Minitas para irse los 4 juntos en el mismo carro hacia San Pedro Sula.',
+                        photoTip: 'Selfie de los 4 antes de arrancar rumbo al aeropuerto con las maletas listas.',
+                        logistics: 'Revisar combustible, documentos (pasaportes y visas), espacio en baúl y efectivo para peajes.',
+                        transit: 'Carro propio por CA-5 Norte (Col. Minitas → Texaco salida al norte)',
+                        transitTime: '15–25 min',
+                        transitCost: 'Incluido en combustible ($55.94 USD total)'
+                    },
+                    {
+                        id: 'd1-2',
+                        time: '09:20 – 09:40 AM',
+                        duration: '20 min',
+                        name: 'Texaco salida al norte (Baleadas)',
+                        zone: 'Salida al Norte, TGU',
+                        address: 'Estación Texaco • Carretera CA-5 Norte',
+                        category: 'Gastronomía',
+                        indoor: false,
+                        cost: 'Efectivo Lps',
+                        description: 'Parada rápida para comprar baleadas calientes para el camino antes de tomar carretera abierta rumbo a la zona norte.',
+                        photoTip: 'Foto rápida de las baleadas recién hechas antes de subir al carro.',
+                        logistics: 'Llevar efectivo en lempiras para pagar rápido y no retrasar la ruta.',
+                        transit: 'En carro por CA-5 Norte rumbo a Peña Blanca',
+                        transitTime: '2 h – 2 h 15 min',
+                        transitCost: 'Peajes CA-5 + combustible incluido'
+                    },
+                    {
+                        id: 'd1-3',
+                        time: '11:45 AM – 12:30 PM',
+                        duration: '45 min',
+                        name: 'El Dorado Café en Peña Blanca',
+                        zone: 'Peña Blanca, Cortés',
+                        address: 'Peña Blanca, cerca del Lago de Yojoa (CA-5)',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: 'Consumo local',
+                        description: 'Parada para café y descanso antes de continuar al aeropuerto. Buen momento para estirar las piernas y usar baños.',
+                        photoTip: 'Foto del café con el paisaje verde de la zona de Peña Blanca de fondo.',
+                        logistics: 'Parada cómoda antes del último tramo hacia el aeropuerto Ramón Villeda Morales.',
+                        transit: 'En carro por CA-5 Norte → Aeropuerto SAP',
+                        transitTime: '1 h 15 min – 1 h 30 min',
+                        transitCost: 'Incluido en combustible + peajes'
+                    },
+                    {
+                        id: 'd1-4',
+                        time: '04:30 PM',
+                        duration: '3 h 40 min pre-vuelo',
+                        name: 'Llegada al Aeropuerto SAP (Ramón Villeda Morales)',
+                        zone: 'San Pedro Sula, Cortés',
+                        address: 'Aeropuerto Internacional Ramón Villeda Morales (SAP)',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0 USD',
+                        description: 'Presentación en mostrador de Avianca con pasaportes vigentes, visa americana y confirmación PNR BOY8F9. Verifica medidas de tu artículo personal (Tarifa Light).',
+                        photoTip: 'Foto de los pasaportes y pases de abordar para el recuerdo del arranque del viaje.',
+                        logistics: 'Llegar con amplio margen para check-in, seguridad y migración.',
+                        transit: 'Estacionamiento del aeropuerto → Terminal de Salidas (a pie)',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD (parqueo aparte)'
+                    },
+                    {
+                        id: 'd1-5',
+                        time: '08:10 PM',
+                        duration: 'Vuelo nocturno',
+                        name: 'Vuelo internacional Avianca (PNR: BOY8F9) SAP → JFK',
+                        zone: 'En tránsito hacia Nueva York',
+                        address: 'SAP → JFK (Aeropuerto Internacional John F. Kennedy)',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: 'Pagado ($1,105.74 E&V)',
+                        description: 'Vuelo internacional rumbo a Nueva York. Ten a mano abrigo, gorro y suéter en el artículo personal porque en NY hace frío desde el aterrizaje.',
+                        photoTip: 'Foto desde la ventanilla en el descenso viendo las luces de Nueva York.',
+                        logistics: 'Confirmar estado del vuelo en la app de Avianca. Coordinar llegada con anfitriona Claudia.',
+                        transit: 'Vuelo comercial Avianca (SAP → JFK)',
+                        transitTime: 'Según itinerario de aerolínea',
+                        transitCost: 'Incluido en boleto'
+                    }
+                ]
+            },
+            {
+                id: 'dia2',
+                label: 'Día 2 (Mié 30 Dic)',
+                shortLabel: 'Día 2 • 30 Dic',
+                title: 'Llegada JFK, Midtown, Navidad y Times Square',
+                subtitle: 'Aterrizaje de madrugada, descanso en North Bergen y recorrido completo por Midtown, Quinta Avenida y Times Square (Hoja CHAT GPT CES).',
+                zone: 'JFK → North Bergen → Midtown / Times Square',
+                walkingSummary: {
+                    distance: '5.5 – 6.5 km (3.4 – 4.0 mi)',
+                    steps: '~8,000 – 9,500 pasos',
+                    time: '1 h 20 min',
+                    level: 'Moderado',
+                    note: 'Recorrido lineal por Midtown, 5th Ave, Times Square y Hudson Yards (The Vessel).'
+                },
+                activities: [
+                    {
+                        id: 'd2-jfk',
+                        time: '04:00 AM',
+                        duration: '2 h',
+                        name: 'Llegada a JFK (Migración y Aduana)',
+                        zone: 'Queens, NY',
+                        address: 'John F. Kennedy International Airport (JFK)',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0 USD',
+                        description: 'Aterrizaje, control migratorio, recolección de equipaje y preparación con ropa de invierno antes de salir de la terminal.',
+                        photoTip: 'Primera selfie oficial de llegada a Nueva York.',
+                        logistics: 'Salir por la zona oficial de Ride App Pick-Up (Uber/Lyft) o hacia AirTrain.',
+                        transit: 'Puerta de desembarque → Migración y Aduana (a pie)',
+                        transitTime: '45–90 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-transfer',
+                        time: '06:00 – 07:30 AM',
+                        duration: '1 h 15 min',
+                        name: 'Traslado JFK → Hospedaje en North Bergen',
+                        zone: 'Queens → North Bergen, NJ',
+                        address: '1715 John F. Kennedy Blvd, North Bergen, NJ 07047',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '~$28–$36 c/u (XL)',
+                        description: 'Opción recomendada: Uber XL / Lyft XL directo para los 4 con maletas. Opción económica: AirTrain ($8.50) + LIRR ($5–$7) + NJ Transit ($3.50).',
+                        photoTip: 'Foto rápida al cruzar hacia Manhattan/New Jersey viendo el amanecer invernal.',
+                        logistics: 'Pedir siempre el carro desde la app oficial dentro de la terminal.',
+                        transit: 'Uber XL / Lyft XL directo (o AirTrain + LIRR + NJ Transit)',
+                        transitTime: 'XL: 55–75 min • Público: 1 h 35 min',
+                        transitCost: 'XL: ~$110–$145 total • Público: ~$18–$24 p/p'
+                    },
+                    {
+                        id: 'd2-rest',
+                        time: '07:30 – 10:00 AM',
+                        duration: '2 h 30 min',
+                        name: 'Descanso y Desayuno en Base North Bergen',
+                        zone: 'North Bergen, NJ',
+                        address: '1715 John F. Kennedy Blvd, North Bergen, NJ 07047',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0 USD',
+                        description: 'Ducha caliente, desayuno tranquilo y descanso en el apartamento de Claudia. Salida programada hacia Manhattan a las 10:00 AM.',
+                        photoTip: 'Verifica que los celulares y power bank estén al 100%.',
+                        logistics: 'Las actividades de la hoja CHAT GPT CES inician a las 9:00 AM como referencia; si salen a las 10:00 AM pueden recorrerlas en el mismo orden lineal.',
+                        transit: 'Bus NJ Transit (123/125/320) → Port Authority Bus Terminal',
+                        transitTime: '25–30 min',
+                        transitCost: '~$3.50 USD p/p'
+                    },
+                    {
+                        id: 'd2-1',
+                        time: '09:00 AM',
+                        duration: '1 h',
+                        name: 'Bryant Park & Winter Village',
+                        zone: 'Midtown',
+                        address: 'Sixth Ave & 42nd St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Recorrer Winter Village, casitas navideñas y pista de patinaje.',
+                        photoTip: 'Encuadre simétrico del árbol, la pista y los rascacielos.',
+                        logistics: '10 min caminando al este por W 42nd St desde Port Authority.',
+                        transit: 'Bus NJ Transit → Port Authority + a pie por W 42nd St',
+                        transitTime: '30 min',
+                        transitCost: '~$3.50 USD p/p'
+                    },
+                    {
+                        id: 'd2-2',
+                        time: '10:00 AM',
+                        duration: '1 h',
+                        name: 'New York Public Library (NYPL)',
+                        zone: 'Midtown',
+                        address: '476 Fifth Avenue',
+                        category: 'Cultura',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Conocer su arquitectura y visitar sus salas históricas.',
+                        photoTip: 'Escalinata frontal con los leones de mármol y Rose Main Reading Room.',
+                        logistics: 'En la misma manzana de Bryant Park.',
+                        transit: 'A pie desde Bryant Park',
+                        transitTime: '2 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-3',
+                        time: '11:00 AM',
+                        duration: '1 h',
+                        name: 'Grand Central Terminal',
+                        zone: 'Midtown',
+                        address: '89 E 42nd Street',
+                        category: 'Spot de Fotos',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Conocer el vestíbulo principal, famoso reloj y galería de susurros.',
+                        photoTip: 'Toma con gran angular desde las escaleras de mármol del vestíbulo.',
+                        logistics: '6 min caminando hacia el este por E 42nd St.',
+                        transit: 'A pie por E 42nd St',
+                        transitTime: '6 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-4',
+                        time: '12:00 PM',
+                        duration: '1 h',
+                        name: 'Almuerzo por Midtown',
+                        zone: 'Midtown',
+                        address: 'Midtown Manhattan',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$10',
+                        description: 'Almuerzo reconfortante por la zona de Midtown.',
+                        photoTip: 'Clásico slice de pizza neoyorquina o café caliente.',
+                        logistics: 'Cerca de Grand Central y 5th Avenue.',
+                        transit: 'A pie por Midtown',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-5',
+                        time: '01:00 PM',
+                        duration: '30 min',
+                        name: 'Apple Store en Fifth Avenue',
+                        zone: 'Midtown',
+                        address: '767 Fifth Avenue',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Conocer la famosa tienda insignia de cristal subterránea.',
+                        photoTip: 'Reflejo del cubo de cristal con los edificios de Midtown detrás.',
+                        logistics: 'Metro E/M o caminata hacia el norte por 5th Ave.',
+                        transit: 'A pie por Fifth Avenue hacia el norte',
+                        transitTime: '15–18 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-6',
+                        time: '01:30 PM',
+                        duration: '30 min',
+                        name: 'Recorrido por la Quinta Avenida',
+                        zone: 'Midtown',
+                        address: 'Fifth Avenue',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Escaparates festivos y paseo por la avenida más icónica.',
+                        photoTip: 'Vitrinas navideñas de tiendas de lujo decoradas.',
+                        logistics: 'Caminata lineal bajando hacia el sur por Fifth Ave.',
+                        transit: 'A pie bajando por Fifth Avenue',
+                        transitTime: '10 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-7',
+                        time: '02:00 PM',
+                        duration: '45 min',
+                        name: "St. Patrick's Cathedral",
+                        zone: 'Midtown',
+                        address: 'Fifth Avenue (frente a Rockefeller)',
+                        category: 'Cultura',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Catedral gótica histórica; recorrer su impresionante interior.',
+                        photoTip: 'Contrapicado de las agujas góticas rodeadas de rascacielos.',
+                        logistics: 'Entrada gratuita frente a Rockefeller Center.',
+                        transit: 'A pie por Fifth Avenue',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-8',
+                        time: '02:45 PM',
+                        duration: '30 min',
+                        name: 'Nintendo NY Store',
+                        zone: 'Rockefeller Ctr',
+                        address: '10 Rockefeller Plaza',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Visitar la tienda oficial interactiva de Nintendo.',
+                        photoTip: 'Foto con las estatuas de tamaño real de Mario y Link.',
+                        logistics: 'Cruzando la calle desde St. Patrick’s.',
+                        transit: 'A pie hacia Rockefeller Plaza',
+                        transitTime: '4 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-9',
+                        time: '03:30 PM',
+                        duration: '45 min',
+                        name: "M&M'S World Times Square",
+                        zone: 'Times Square',
+                        address: '1600 Broadway',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Recorrer la tienda temática multinivel llena de color.',
+                        photoTip: 'Mural gigante de tubos de colores de M&M’s.',
+                        logistics: 'Caminata corta hacia el oeste por 48th St hasta Broadway.',
+                        transit: 'A pie por W 48th St hasta Broadway',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-10',
+                        time: '04:00 PM',
+                        duration: '45 min',
+                        name: 'Rockefeller Center & Árbol Navideño',
+                        zone: 'Rockefeller Ctr',
+                        address: '45 Rockefeller Plaza',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Conocer el emblemático árbol de Navidad y la pista de patinaje.',
+                        photoTip: 'Desde la acera de la Quinta Avenida con los ángeles iluminados.',
+                        logistics: 'Hora ideal cerca del atardecer cuando el árbol brilla más.',
+                        transit: 'A pie hacia Rockefeller Plaza',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-11',
+                        time: '05:00 PM',
+                        duration: '1 h',
+                        name: 'Times Square',
+                        zone: 'Times Square',
+                        address: 'Broadway & 7th Ave',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Recorrer sus icónicas pantallas gigantes y ambiente nocturno.',
+                        photoTip: 'Escaleras rojas de TKTS para panorámica de toda la plaza.',
+                        logistics: 'Caminata corta hacia el oeste desde Rockefeller.',
+                        transit: 'A pie hacia Broadway & 7th Ave',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-12',
+                        time: '06:00 PM',
+                        duration: '1 h',
+                        name: 'Central Perk (Cafetería FRIENDS)',
+                        zone: 'Times Square',
+                        address: 'Times Square District',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$20',
+                        description: 'Visitar la cafetería temática oficial inspirada en FRIENDS.',
+                        photoTip: 'Foto en el icónico sofá naranja con un café caliente.',
+                        logistics: 'En la zona de Times Square.',
+                        transit: 'A pie dentro de Times Square',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd2-13',
+                        time: '07:00 PM',
+                        duration: '1 h',
+                        name: 'The Vessel (Hudson Yards)',
+                        zone: 'Hudson Yards / West Side',
+                        address: '20 Hudson Yards, New York, NY 10001',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0 (exterior)',
+                        description: 'Escultura arquitectónica icónica en forma de colmena iluminada de noche. A su lado está The Shops at Hudson Yards por si quieren entrar a calentarse.',
+                        photoTip: 'Toma contrapicada desde la base o desde la plaza frente a las luces navideñas.',
+                        logistics: 'Cierre de visita interior suele ser 7:00 PM, pero la plaza exterior y las luces navideñas lucen espectaculares de noche.',
+                        transit: 'Metro línea 7 (1 parada desde Times Sq → 34 St–Hudson Yards) o a pie',
+                        transitTime: '8 min metro / 15 min a pie',
+                        transitCost: '$2.90 USD metro / $0 a pie'
+                    }
+                ]
+            },
+            {
+                id: 'dia3',
+                label: 'Día 3 (Jue 31 Dic)',
+                shortLabel: 'Día 3 • 31 Dic',
+                title: 'Brooklyn Amanecer & SUMMIT Fin de Año',
+                subtitle: 'Cruce del Puente de Brooklyn al amanecer, DUMBO, atardecer en SUMMIT One Vanderbilt y bienvenida del 2027 en NJ.',
+                zone: 'Brooklyn Bridge → DUMBO → Midtown → NJ',
+                walkingSummary: {
+                    distance: '6.5 – 8.0 km (4.0 – 5.0 mi)',
+                    steps: '~9,500 – 11,500 pasos',
+                    time: '1 h 40 min',
+                    level: 'Moderado-Alto',
+                    note: 'Incluye el cruce peatonal de 1.8 km del Brooklyn Bridge, DUMBO y recorridos en Midtown.'
+                },
+                activities: [
+                    {
+                        id: 'd3-1',
+                        time: '05:00 AM',
+                        duration: '1 h – 1 h 30 min',
+                        name: 'Salida desde Nueva Jersey hacia Manhattan',
+                        zone: 'En tránsito',
+                        address: 'Ruta NJ a Manhattan',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$4',
+                        description: 'Traslado temprano hacia Manhattan (salida 5:00 AM) para llegar con margen al acceso peatonal antes del amanecer.',
+                        photoTip: 'Abrigo térmico, gorro y guantes desde la salida.',
+                        logistics: 'Bus NJ Transit hacia Port Authority + Metro hacia Lower Manhattan.',
+                        transit: 'Bus NJ Transit + Metro hacia City Hall / Brooklyn Bridge',
+                        transitTime: '1 h – 1 h 15 min',
+                        transitCost: '$4 USD p/p'
+                    },
+                    {
+                        id: 'd3-2',
+                        time: '06:30 AM',
+                        duration: '15 min',
+                        name: 'Acceso peatonal Brooklyn Bridge',
+                        zone: 'Lower Manhattan',
+                        address: 'Brooklyn Bridge Promenade',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Llegada al acceso peatonal del puente en Manhattan.',
+                        photoTip: 'Foto inicial mirando hacia la pasarela iluminada.',
+                        logistics: 'Acceso frente a City Hall Park.',
+                        transit: 'A pie desde la estación Brooklyn Bridge–City Hall',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-3',
+                        time: '06:45 AM',
+                        duration: '35 min',
+                        name: 'Cruzar a pie el Brooklyn Bridge',
+                        zone: 'Brooklyn Bridge',
+                        address: 'Brooklyn Bridge (1.8 km)',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Cruzar a pie el puente en dirección a Brooklyn con poca gente.',
+                        photoTip: 'Retratos en pareja dentro de los arcos góticos.',
+                        logistics: 'Caminata de 1.8 km sobre la pasarela elevada de madera.',
+                        transit: 'A pie por la pasarela peatonal',
+                        transitTime: '35 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-4',
+                        time: '07:20 AM',
+                        duration: '40 min',
+                        name: 'Amanecer sobre el Skyline de Manhattan',
+                        zone: 'Brooklyn Bridge',
+                        address: 'Brooklyn Bridge',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Disfrutar de los primeros rayos de sol sobre el skyline.',
+                        photoTip: 'Toma panorámica de One World Trade Center y los rascacielos dorados.',
+                        logistics: 'Llevar guantes táctiles para operar el celular en el frío.',
+                        transit: 'Misma pasarela del puente',
+                        transitTime: '0 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-8',
+                        time: '08:00 AM',
+                        duration: '1 h 30 min',
+                        name: 'Desayuno en Brooklyn (antes de DUMBO)',
+                        zone: 'Brooklyn',
+                        address: 'Alrededores de Brooklyn Bridge / DUMBO',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$15',
+                        description: 'Desayuno reconfortante en cafetería local antes de iniciar el recorrido por DUMBO.',
+                        photoTip: 'Café caliente y panadería artesanal para entrar en calor.',
+                        logistics: 'Buen momento para descansar tras la caminata del amanecer.',
+                        transit: 'A pie bajando del Brooklyn Bridge',
+                        transitTime: '5–8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-5',
+                        time: '09:30 AM',
+                        duration: '15 min',
+                        name: 'Llegada a DUMBO',
+                        zone: 'Brooklyn',
+                        address: 'DUMBO Waterfront',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Entrada al histórico barrio ribereño de DUMBO.',
+                        photoTip: 'Calles adoquinadas con bodegas de ladrillo rojo.',
+                        logistics: 'A pocos pasos de la zona de desayuno.',
+                        transit: 'A pie por DUMBO',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-6',
+                        time: '09:45 AM',
+                        duration: '30 min',
+                        name: 'DUMBO & Washington Street',
+                        zone: 'Brooklyn',
+                        address: 'Washington St & Water St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Fotografía clásica con el Manhattan Bridge de fondo.',
+                        photoTip: 'Centra el puente entre los edificios de ladrillo.',
+                        logistics: 'Ubicado en la intersección de Washington St & Water St.',
+                        transit: 'A pie por DUMBO',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-7',
+                        time: '10:15 AM',
+                        duration: '45 min',
+                        name: "Jane's Carousel & Brooklyn Bridge Park",
+                        zone: 'Brooklyn',
+                        address: '1 Old Fulton St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Paseo junto al río con vistas panorámicas de Manhattan.',
+                        photoTip: 'Foto del carrusel de cristal con el puente y el río detrás.',
+                        logistics: 'Frente al East River, ideal para vistas de postal.',
+                        transit: 'A pie hacia el muelle del parque',
+                        transitTime: '6 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-9',
+                        time: '11:00 AM',
+                        duration: '45 min',
+                        name: 'Regreso a Manhattan en metro',
+                        zone: 'En tránsito',
+                        address: 'Subway Brooklyn a Midtown',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$4',
+                        description: 'Traslado en metro de vuelta al centro de Manhattan.',
+                        photoTip: 'Estación High St (A/C) o York St (F).',
+                        logistics: 'Pagar con OMNY (contactless / Apple Pay / Google Pay).',
+                        transit: 'Metro A/C/F hacia Midtown / Grand Central',
+                        transitTime: '35–45 min',
+                        transitCost: '$4 USD p/p'
+                    },
+                    {
+                        id: 'd3-11',
+                        time: '11:45 AM',
+                        duration: '1 h 15 min',
+                        name: 'Tiempo de descanso',
+                        zone: 'Midtown',
+                        address: 'Midtown Manhattan',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Momento para descansar, recargar energía y alistar abrigo.',
+                        photoTip: 'Lleva lentes de sol para la sala de espejos de SUMMIT.',
+                        logistics: 'Mantenerse bajo techo para cuidar energía antes del almuerzo y mirador.',
+                        transit: 'Cerca de Grand Central',
+                        transitTime: '0 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-10',
+                        time: '01:00 PM',
+                        duration: '1 h 30 min',
+                        name: 'Almuerzo cerca de Grand Central',
+                        zone: 'Midtown',
+                        address: 'Alrededores de Grand Central',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$20',
+                        description: 'Almuerzo estratégico cerca de Grand Central previo al mirador.',
+                        photoTip: 'Opciones rápidas y cálidas dentro o alrededor de la terminal.',
+                        logistics: 'Cerca del acceso a SUMMIT One Vanderbilt.',
+                        transit: 'A pie en alrededores de Grand Central',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-12',
+                        time: '02:30 PM',
+                        duration: '30 min',
+                        name: 'Llegada al acceso de SUMMIT',
+                        zone: 'Midtown',
+                        address: '45 E 42nd Street',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Llegada con anticipación obligatoria a los controles de acceso.',
+                        photoTip: 'Ten los boletos QR listos en el teléfono.',
+                        logistics: 'Entrada conectada con Grand Central Terminal.',
+                        transit: 'A pie por el pasaje subterráneo desde Grand Central',
+                        transitTime: '3 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd3-13',
+                        time: '03:00 PM',
+                        duration: '2.5 h',
+                        name: 'SUMMIT One Vanderbilt (Mirador Top)',
+                        zone: 'Midtown',
+                        address: '45 E 42nd Street',
+                        category: 'Mirador',
+                        indoor: true,
+                        cost: '$75',
+                        description: 'Entrada reservada 3:00 PM. Espejos, arte, plataformas y atardecer.',
+                        photoTip: 'Siluetas reflejadas en Air, globos plateados y vista al Chrysler & Empire State.',
+                        logistics: 'Mirador principal del viaje; incluye día, atardecer y noche.',
+                        transit: 'Elevador interno SUMMIT',
+                        transitTime: '2 min',
+                        transitCost: 'Incluido en entrada'
+                    },
+                    {
+                        id: 'd3-14',
+                        time: '05:30 PM',
+                        duration: '30 min',
+                        name: 'Salida del SUMMIT',
+                        zone: 'Midtown',
+                        address: '45 E 42nd Street',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Salida del observatorio tras ver la transición a luces nocturnas.',
+                        photoTip: 'Última foto de la fachada iluminada de One Vanderbilt.',
+                        logistics: 'Toma la línea 7 del metro ahí mismo en Grand Central directo hacia Queens.',
+                        transit: 'Metro línea 7 desde Grand Central → Queens',
+                        transitTime: '15–30 min',
+                        transitCost: '$2.90 USD metro'
+                    },
+                    {
+                        id: 'd3-15',
+                        time: '06:30 PM',
+                        duration: '2 h',
+                        name: 'Cena especial de Fin de Año en Queens',
+                        zone: 'Queens, NY',
+                        address: 'Restaurante en Queens (Long Island City / Astoria / Jackson Heights)',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$50',
+                        description: 'Cena especial de Año Nuevo en Queens antes de partir hacia Central Park.',
+                        photoTip: 'Foto de los 4 brindando por el cierre de 2026.',
+                        logistics: 'Confirmar reserva anticipada para la noche del 31.',
+                        transit: 'Metro línea 7 desde Grand Central hacia Queens',
+                        transitTime: '15–30 min',
+                        transitCost: '$2.90 USD p/p'
+                    },
+                    {
+                        id: 'd3-16',
+                        time: '08:30 PM – Medianoche',
+                        duration: 'Noche',
+                        name: 'Celebración y Bienvenida de Año Nuevo 2027 en Central Park',
+                        zone: 'Central Park, Manhattan',
+                        address: 'Central Park (Mid-Park / zona de fuegos artificiales)',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Recibir el 2027 en Central Park con el ambiente festivo y los fuegos artificiales de medianoche.',
+                        photoTip: 'Video y foto grupal en la cuenta regresiva con el cielo iluminado.',
+                        logistics: 'Ir bien abrigados (gorro, guantes y ropa térmica) y revisar las entradas abiertas del parque. Al terminar, volver a North Bergen vía bus NJ Transit o Uber XL.',
+                        transit: 'Metro desde Queens → Central Park (ej. 7 + B/D/F/Q o N/W)',
+                        transitTime: '30–45 min',
+                        transitCost: '$2.90 USD metro'
+                    }
+                ]
+            },
+            {
+                id: 'dia4',
+                label: 'Día 4 (Vie 01 Ene)',
+                shortLabel: 'Día 4 • 01 Ene',
+                title: 'Central Park, The Met, West Village & Broadway',
+                subtitle: 'Arranque del 2027 recorriendo Central Park de sur a norte, The Met Steps, West Village y noche de Broadway.',
+                zone: 'Central Park → Upper East Side → West Village → Theater District',
+                walkingSummary: {
+                    distance: '8.0 – 9.5 km (5.0 – 5.9 mi)',
+                    steps: '~11,500 – 13,500 pasos',
+                    time: '2 h 00 min',
+                    level: 'Alto',
+                    note: 'Es el día con más caminata del viaje por Central Park y West Village; lleven calzado muy cómodo.'
+                },
+                activities: [
+                    {
+                        id: 'd4-1',
+                        time: '09:00 AM',
+                        duration: '30 min',
+                        name: 'The Plaza Hotel',
+                        zone: 'Midtown / CP South',
+                        address: '768 Fifth Avenue',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Conocer el icónico hotel de Home Alone 2; fotos de la fachada.',
+                        photoTip: 'Encuadre frontal desde la plaza con la fuente y los carruajes.',
+                        logistics: 'Bus NJ Transit → Port Authority + metro E/M o caminata a 59th St.',
+                        transit: 'Bus NJ Transit + Metro o a pie',
+                        transitTime: '40–45 min',
+                        transitCost: '~$3.50–$6.40 USD p/p'
+                    },
+                    {
+                        id: 'd4-2',
+                        time: '09:30 AM',
+                        duration: '15 min',
+                        name: 'Entrada a Central Park (Zona Sur)',
+                        zone: 'Central Park',
+                        address: 'Central Park South & 5th Ave',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Acceso sur al parque para iniciar la caminata matutina.',
+                        photoTip: 'Primeras vistas de los senderos arbolados con los rascacielos detrás.',
+                        logistics: 'Justo frente a The Plaza Hotel.',
+                        transit: 'A pie cruzando 59th St',
+                        transitTime: '2 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-3',
+                        time: '09:45 AM',
+                        duration: '30 min',
+                        name: 'Gapstow Bridge',
+                        zone: 'Central Park',
+                        address: 'Central Park at 62nd St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Puente de piedra clásico con vista hacia el Plaza Hotel.',
+                        photoTip: 'Desde la orilla este del estanque se logra la postal clásica.',
+                        logistics: 'A pocos minutos del acceso sur.',
+                        transit: 'A pie dentro de Central Park',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-4',
+                        time: '10:15 AM',
+                        duration: '45 min',
+                        name: 'Wollman Rink',
+                        zone: 'Central Park',
+                        address: '830 Fifth Avenue',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Mirar el ambiente festivo de la pista de patinaje sobre hielo.',
+                        photoTip: 'Pista con el skyline de Midtown de fondo.',
+                        logistics: 'Ideal para ver patinar o tomar un chocolate caliente.',
+                        transit: 'A pie dentro de Central Park',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-5',
+                        time: '11:00 AM',
+                        duration: '30 min',
+                        name: 'The Mall (Paseo Arbolado)',
+                        zone: 'Central Park',
+                        address: 'Mid-Park 66th to 72nd St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Famoso corredor arbolado rodeado de olmos americanos.',
+                        photoTip: 'Foto simétrica en el centro del corredor con los bancos a los lados.',
+                        logistics: 'Camino directo hacia Bethesda Terrace.',
+                        transit: 'A pie hacia el norte por el parque',
+                        transitTime: '10 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-6',
+                        time: '11:30 AM',
+                        duration: '30 min',
+                        name: 'Bethesda Terrace & Bethesda Fountain',
+                        zone: 'Central Park',
+                        address: '72nd St Cross Drive',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: "La 'Ángel de las Aguas', icónico corazón de Central Park.",
+                        photoTip: 'Arcos de Bethesda con la fuente y el lago detrás.',
+                        logistics: 'Buen punto para escuchar músicos callejeros.',
+                        transit: 'A pie saliendo de The Mall',
+                        transitTime: '3 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-7',
+                        time: '12:00 PM',
+                        duration: '30 min',
+                        name: 'Bow Bridge',
+                        zone: 'Central Park',
+                        address: 'Mid-Park at 74th St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Puente victoriano romántico con hermosos reflejos en el lago.',
+                        photoTip: 'Fotos en pareja desde el centro del puente mirando hacia el agua.',
+                        logistics: 'Muy cerca de Bethesda Terrace.',
+                        transit: 'A pie bordeando el lago',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-8',
+                        time: '12:30 PM',
+                        duration: '30 min',
+                        name: 'Strawberry Fields & Mosaico Imagine',
+                        zone: 'Central Park',
+                        address: 'Mid-Park at 72nd St W',
+                        category: 'Cultura',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Memorial pacífico en homenaje a John Lennon frente al edificio Dakota.',
+                        photoTip: 'Foto cenital del mosaico circular "IMAGINE".',
+                        logistics: 'En el lado oeste de Central Park (72nd St).',
+                        transit: 'A pie hacia el oeste',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-9',
+                        time: '01:00 PM',
+                        duration: '1 h',
+                        name: 'Almuerzo por Upper East Side',
+                        zone: 'Upper East Side',
+                        address: 'Madison Ave / 5th Ave',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$15',
+                        description: 'Almuerzo reparador de Año Nuevo en el Upper East Side.',
+                        photoTip: 'Opciones clásicas de café y bistro de la zona.',
+                        logistics: 'Verificar horarios especiales del 1 de enero.',
+                        transit: 'A pie cruzando el parque hacia el este',
+                        transitTime: '15 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-10',
+                        time: '02:00 PM',
+                        duration: '30 min',
+                        name: 'The Met Steps (Escaleras de The Met)',
+                        zone: 'Upper East Side',
+                        address: '1000 Fifth Avenue',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Escalinatas emblemáticas escenario de Gossip Girl.',
+                        photoTip: 'Sentarse en los escalones con la fachada clásica del museo detrás.',
+                        logistics: 'La entrada al museo es opcional.',
+                        transit: 'A pie por 5th Avenue',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-11',
+                        time: '02:30 PM',
+                        duration: '45 min',
+                        name: 'Recorrido alrededores de The Met',
+                        zone: 'Upper East Side',
+                        address: 'Fifth Avenue & 82nd St',
+                        category: 'Cultura',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Paseo fotográfico por la Quinta Avenida y mansiones históricas.',
+                        photoTip: 'Arquitectura clásica de los edificios frente al parque.',
+                        logistics: 'Caminata tranquila hacia la estación de metro.',
+                        transit: 'A pie por Upper East Side',
+                        transitTime: '10 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-11b',
+                        time: '03:15 PM',
+                        duration: '30 min',
+                        name: 'Comprar entradas de Broadway (TKTS Times Square)',
+                        zone: 'Times Square / Theater District',
+                        address: 'TKTS Duffy Square (47th St & Broadway)',
+                        category: 'Bajo Techo',
+                        indoor: false,
+                        cost: 'Según función',
+                        description: 'Parada para comprar las entradas de la función de la noche con descuentos del mismo día (20%–50%) en la taquilla TKTS bajo las escaleras rojas, o verificar disponibilidad en TodayTix / taquilla oficial.',
+                        photoTip: 'Foto rápida en las escaleras rojas de TKTS con las pantallas de Times Square de fondo.',
+                        logistics: 'Ir antes de West Village asegura mejores asientos y precios para la función de las 7:30 PM.',
+                        transit: 'Metro línea Q/4/5/6 hacia Times Square–42 St',
+                        transitTime: '20 min',
+                        transitCost: '$2.90 USD p/p'
+                    },
+                    {
+                        id: 'd4-12',
+                        time: '03:45 PM',
+                        duration: '20 min',
+                        name: 'Traslado hacia West Village',
+                        zone: 'En tránsito',
+                        address: 'Metro Times Square → West Village',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$3',
+                        description: 'Metro hacia el sur de Manhattan desde Times Square para conocer West Village.',
+                        photoTip: 'Línea 1 desde Times Sq–42 St hasta Christopher St / Sheridan Sq.',
+                        logistics: 'Pagar con OMNY (contactless).',
+                        transit: 'Metro línea 1 hacia West Village',
+                        transitTime: '15–20 min',
+                        transitCost: '$2.90 USD p/p'
+                    },
+                    {
+                        id: 'd4-13',
+                        time: '04:00 PM',
+                        duration: '1.5 h',
+                        name: 'Recorrido por West Village',
+                        zone: 'West Village',
+                        address: 'Bleecker, Grove & Bedford St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Calles adoquinadas, boutiques y fachada del edificio de Friends (90 Bedford St).',
+                        photoTip: 'Esquina de Bedford St & Grove St para la foto del apartamento de Friends.',
+                        logistics: 'Una de las zonas más fotogénicas de todo Manhattan.',
+                        transit: 'A pie por West Village',
+                        transitTime: '10 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-14',
+                        time: '05:30 PM',
+                        duration: '45 min',
+                        name: 'Washington Square Park',
+                        zone: 'Greenwich Village',
+                        address: 'Washington Square Park',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Arco de Washington, ambiente universitario y vida cultural.',
+                        photoTip: 'Arco iluminado al anochecer con el Empire State al fondo.',
+                        logistics: 'A pocos pasos de West Village.',
+                        transit: 'A pie por Greenwich Village',
+                        transitTime: '10 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd4-15',
+                        time: '07:30 PM',
+                        duration: '3 h',
+                        name: 'Espectáculo de Broadway & Times Square',
+                        zone: 'Theater District',
+                        address: 'TKTS Duffy Square (47th St & Broadway) / Theater District',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$35',
+                        description: 'Asistir a un musical de Broadway y disfrutar Times Square de noche. Dónde comprar entradas: en la taquilla TKTS Times Square (bajo las escaleras rojas en Duffy Square, 47th St & Broadway) para descuentos del mismo día (20%–50%), en la app TodayTix o directamente en la taquilla oficial del teatro.',
+                        photoTip: 'Marquesinas iluminadas de los teatros de Broadway.',
+                        logistics: 'Tip de compra: llegar a la fila de TKTS antes de las 3:00–5:00 PM (o usar la sucursal de Lincoln Center si hay mucha fila) y revisar qué obras tienen función el 1 de enero. Al finalizar, regresar a North Bergen vía bus NJ Transit desde Port Authority.',
+                        transit: 'Metro hacia Times Sq + bus NJ Transit al finalizar',
+                        transitTime: '20 min + 30 min regreso',
+                        transitCost: '$2.90 + $3.50 USD'
+                    }
+                ]
+            },
+            {
+                id: 'dia5',
+                label: 'Día 5 (Sáb 02 Ene)',
+                shortLabel: 'Día 5 • 02 Ene',
+                title: 'Lower Manhattan, 9/11, Compras & Miradores NJ',
+                subtitle: 'Historia en el distrito financiero, compras estratégicas en Century 21, Staten Island Ferry gratis y atardecer desde NJ.',
+                zone: 'Lower Manhattan → Ferry → Jersey City',
+                walkingSummary: {
+                    distance: '6.0 – 7.5 km (3.7 – 4.7 mi)',
+                    steps: '~8,500 – 10,500 pasos',
+                    time: '1 h 30 min',
+                    level: 'Moderado-Alto',
+                    note: 'Caminatas cortas continuas entre 9/11, Century 21, Wall St, Battery Park y miradores de NJ.'
+                },
+                activities: [
+                    {
+                        id: 'd5-1',
+                        time: '09:00 AM',
+                        duration: '45 min',
+                        name: '9/11 Memorial (Fuentes Conmemorativas)',
+                        zone: 'Lower Manhattan',
+                        address: '180 Greenwich Street',
+                        category: 'Cultura',
+                        indoor: false,
+                        cost: '$0',
+                        description: "Monumento 'Reflecting Absence' en las huellas de las Torres Gemelas.",
+                        photoTip: 'Detalle de las cascadas reflectantes y el rascacielos detrás.',
+                        logistics: 'Metro A/C/E desde Port Authority hasta Chambers St / WTC.',
+                        transit: 'Bus NJ Transit → Port Authority + Metro A/C/E → WTC',
+                        transitTime: '45–50 min',
+                        transitCost: '~$6.40 USD p/p'
+                    },
+                    {
+                        id: 'd5-2',
+                        time: '09:45 AM',
+                        duration: '2 h',
+                        name: 'Museo del 11-S (9/11 Museum)',
+                        zone: 'Lower Manhattan',
+                        address: '180 Greenwich Street',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$33',
+                        description: 'Visita conmovedora al museo subterráneo histórico.',
+                        photoTip: 'Respeta las zonas sin fotografía dentro de las salas conmemorativas.',
+                        logistics: 'Justo a un lado de las fuentes.',
+                        transit: 'A pie en la plaza del memorial',
+                        transitTime: '2 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-3',
+                        time: '12:00 PM',
+                        duration: '30 min',
+                        name: 'The Oculus (World Trade Center)',
+                        zone: 'Lower Manhattan',
+                        address: 'Church St & Fulton St',
+                        category: 'Bajo Techo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Centro de transporte y compras diseñado por Santiago Calatrava.',
+                        photoTip: 'Simetría total desde el balcón superior mirando al centro.',
+                        logistics: 'Ideal para resguardarse del frío.',
+                        transit: 'A pie saliendo del museo',
+                        transitTime: '2 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-4',
+                        time: '12:30 PM',
+                        duration: '30 min',
+                        name: 'One World Trade Center (Exterior)',
+                        zone: 'Lower Manhattan',
+                        address: '285 Fulton Street',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Fotos del rascacielos más alto y su plaza circundante.',
+                        photoTip: 'Contrapicado desde la base apuntando al cielo.',
+                        logistics: 'Junto al Oculus.',
+                        transit: 'A pie saliendo del Oculus',
+                        transitTime: '2 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-5',
+                        time: '01:00 PM',
+                        duration: '1.5 h',
+                        name: 'Almuerzo y Compras en Century 21',
+                        zone: 'Lower Manhattan',
+                        address: '22 Cortlandt Street',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$25',
+                        description: 'Almuerzo y visita estratégica a Century 21 (descuentos en moda).',
+                        photoTip: '1ª elección para descuentos en Downtown Manhattan.',
+                        logistics: 'Ropa y calzado <$110 exentos de tax local NY City.',
+                        transit: 'A pie hacia Cortlandt St',
+                        transitTime: '3 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-6',
+                        time: '02:30 PM',
+                        duration: '30 min',
+                        name: 'Wall Street & Federal Hall',
+                        zone: 'Lower Manhattan',
+                        address: 'Wall St & Broad St',
+                        category: 'Cultura',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Distrito Financiero, Federal Hall y Trinity Church.',
+                        photoTip: 'Fachada neoclásica de la Bolsa de Nueva York (NYSE).',
+                        logistics: 'Caminata corta hacia el sur.',
+                        transit: 'A pie hacia Wall St',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-7',
+                        time: '03:00 PM',
+                        duration: '30 min',
+                        name: 'Charging Bull (Toro de Wall Street)',
+                        zone: 'Lower Manhattan',
+                        address: 'Broadway & Morris St',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Fotografía tradicional con el icónico toro de bronce.',
+                        photoTip: 'Fila suele avanzar rápido; ten la cámara lista.',
+                        logistics: 'Sobre Broadway cerca de Bowling Green.',
+                        transit: 'A pie hacia Bowling Green',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-8',
+                        time: '03:30 PM',
+                        duration: '15 min',
+                        name: 'Traslado al Staten Island Ferry',
+                        zone: 'Lower Manhattan',
+                        address: 'Whitehall Terminal',
+                        category: 'Logística/Vuelo',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Caminata hacia Battery Park y Whitehall Terminal.',
+                        photoTip: 'Vistas al puerto de Nueva York al llegar.',
+                        logistics: 'Terminal de ferries gratuita.',
+                        transit: 'A pie hacia Whitehall Terminal',
+                        transitTime: '8 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-9',
+                        time: '03:45 PM',
+                        duration: '1.5 h',
+                        name: 'Staten Island Ferry (Ida y Vuelta)',
+                        zone: 'Lower Manhattan',
+                        address: 'Whitehall Terminal',
+                        category: 'Spot de Fotos',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Ferry 100% GRATIS con vistas directas a la Estatua de la Libertad.',
+                        photoTip: 'Ubícate del lado derecho al salir para fotografiar la estatua.',
+                        logistics: 'Al llegar a Staten Island hay que bajar y abordar el siguiente ferry de regreso.',
+                        transit: 'Ferry gratuito ida y vuelta',
+                        transitTime: '1 h 30 min total',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd5-10',
+                        time: '05:30 PM',
+                        duration: '1 h',
+                        name: 'Liberty State Park (Vistas Atardecer)',
+                        zone: 'Jersey City, NJ',
+                        address: '1 Audrey Zapp Dr, JC',
+                        category: 'Mirador',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Vistas panorámicas de la Estatua de la Libertad y skyline de Manhattan.',
+                        photoTip: 'Silueta completa iluminada al caer la tarde.',
+                        logistics: 'Cruce a Jersey City vía PATH o Uber compartido entre los 4.',
+                        transit: 'PATH / Uber desde Lower Manhattan a Jersey City',
+                        transitTime: '25–30 min',
+                        transitCost: '~$2.90 PATH / ~$6 c/u Uber'
+                    },
+                    {
+                        id: 'd5-11',
+                        time: '07:00 PM',
+                        duration: '2 h',
+                        name: 'Exchange Place & Cena en Jersey City',
+                        zone: 'Jersey City, NJ',
+                        address: 'Christopher Columbus Dr',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$25',
+                        description: 'Vista nocturna espectacular de rascacielos iluminados y cena en NJ.',
+                        photoTip: 'Mejor vista nocturna frontal de One World Trade Center.',
+                        logistics: 'Luego regresar a descansar a North Bergen.',
+                        transit: 'Uber / Light Rail hacia North Bergen',
+                        transitTime: '20–25 min',
+                        transitCost: '~$3–$8 USD p/p'
+                    }
+                ]
+            },
+            {
+                id: 'dia6',
+                label: 'Día 6 (Dom 03 Ene)',
+                shortLabel: 'Día 6 • 03 Ene',
+                title: 'Despedida NJ, Checkout & Regreso',
+                subtitle: 'Últimas fotos frente al Hudson, checkout oficial Airbnb (11:00 AM), compras de conveniencia y traslado anticipado a JFK.',
+                zone: 'North Bergen / Jersey City → JFK',
+                walkingSummary: {
+                    distance: '2.5 – 3.5 km (1.5 – 2.2 mi)',
+                    steps: '~3,500 – 5,000 pasos',
+                    time: '45 min',
+                    level: 'Ligero',
+                    note: 'Paseo relajado en Exchange Place, Newport Centre Mall y terminales de JFK.'
+                },
+                showFlightBanner: 'inbound',
+                activities: [
+                    {
+                        id: 'd6-1',
+                        time: '08:00 AM',
+                        duration: '1 h',
+                        name: 'Desayuno en Nueva Jersey',
+                        zone: 'North Bergen / JC',
+                        address: 'Cafetería local / Hospedaje',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$25',
+                        description: 'Desayuno tranquilo para comenzar la última jornada.',
+                        photoTip: 'Último café del viaje antes de preparar maletas.',
+                        logistics: 'Cerca del hospedaje.',
+                        transit: 'A pie / en hospedaje',
+                        transitTime: '5 min',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd6-2',
+                        time: '09:00 AM',
+                        duration: '1 h',
+                        name: 'Recorrido por Exchange Place',
+                        zone: 'Jersey City, NJ',
+                        address: 'Owen Grundy Park',
+                        category: 'Spot de Fotos',
+                        indoor: false,
+                        cost: '$0',
+                        description: 'Última sesión de fotos de día del skyline frente al Hudson.',
+                        photoTip: 'Foto grupal de los 4 con Manhattan de fondo.',
+                        logistics: 'Mirador gratuito de acceso directo.',
+                        transit: 'Uber / bus hacia Owen Grundy Park',
+                        transitTime: '15–20 min',
+                        transitCost: '~$3–$5 USD p/p'
+                    },
+                    {
+                        id: 'd6-3',
+                        time: '10:00 AM',
+                        duration: '30 min',
+                        name: 'Regreso al alojamiento en North Bergen',
+                        zone: 'North Bergen / JC',
+                        address: '1715 John F. Kennedy Blvd, North Bergen, NJ 07047',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Regreso al alojamiento para coordinar salida y maletas.',
+                        photoTip: 'Revisa enchufes, baños y clósets para no olvidar nada.',
+                        logistics: 'Prepararse para el check-out puntual.',
+                        transit: 'Bus / Uber a North Bergen',
+                        transitTime: '20 min',
+                        transitCost: '~$3–$5 USD p/p'
+                    },
+                    {
+                        id: 'd6-4',
+                        time: '10:30 AM – 12:30 PM',
+                        duration: '2 h',
+                        name: 'Recoger equipaje y Check-out (11:00 AM oficial Airbnb)',
+                        zone: 'North Bergen, NJ',
+                        address: '1715 John F. Kennedy Blvd, North Bergen, NJ 07047',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Empaque de compras, preparación de maletas y check-out oficial en Airbnb (11:00 AM).',
+                        photoTip: 'Pesar maletas para cumplir con la Tarifa Light de Avianca.',
+                        logistics: 'Entregar llaves/código según indicaciones de Claudia.',
+                        transit: 'Dentro del alojamiento',
+                        transitTime: 'N/A',
+                        transitCost: '$0 USD'
+                    },
+                    {
+                        id: 'd6-5',
+                        time: '01:00 PM',
+                        duration: '2 h',
+                        name: 'Almuerzo y Compras de conveniencia',
+                        zone: 'NJ',
+                        address: 'Newport Centre Mall / JC',
+                        category: 'Gastronomía',
+                        indoor: true,
+                        cost: '$20',
+                        description: 'Almuerzo y últimas compras rápidas de conveniencia en NJ (impuesto reducido 3.3%).',
+                        photoTip: 'Aprovechar para detalles de último minuto.',
+                        logistics: 'Mall comercial urbano cercano antes de ir al aeropuerto.',
+                        transit: 'Uber / Light Rail hacia Newport Centre Mall',
+                        transitTime: '15–20 min',
+                        transitCost: '~$4–$6 USD p/p'
+                    },
+                    {
+                        id: 'd6-6',
+                        time: '04:30 PM',
+                        duration: '2.5 h',
+                        name: 'Traslado anticipado a Aeropuerto JFK',
+                        zone: 'En ruta JFK',
+                        address: 'JFK Airport Expressway',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Margen amplio de seguridad por tráfico pesado hacia Queens.',
+                        photoTip: 'Confirmar terminal exacta de Avianca antes de salir.',
+                        logistics: 'Uber XL / Lyft XL recomendado para los 4 con maletas.',
+                        transit: 'Uber XL / Lyft XL directo a JFK (o transporte público)',
+                        transitTime: '1 h 15 min – 2 h',
+                        transitCost: '~$110–$145 total (XL)'
+                    },
+                    {
+                        id: 'd6-7',
+                        time: '07:30 PM',
+                        duration: '3.5 h',
+                        name: 'Check-in JFK & Vuelo de regreso a Honduras',
+                        zone: 'Queens, NY',
+                        address: 'Aeropuerto Internacional JFK',
+                        category: 'Logística/Vuelo',
+                        indoor: true,
+                        cost: '$0',
+                        description: 'Presentarse 3h–4h antes en JFK; vuelo de regreso previsto a Honduras (Avianca PNR: BOY8F9).',
+                        photoTip: 'Foto final del grupo en la puerta de embarque.',
+                        logistics: 'Vuelo oficial de regreso confirmado: Lunes 4 de enero de 2027 (JFK → SAP).',
+                        transit: 'Terminal de Salidas JFK',
+                        transitTime: '3 h pre-vuelo',
+                        transitCost: 'Incluido en boleto'
+                    }
+                ]
+            }
+        ];
+
+        // ------------------------------------------
+        // 3. CHECKLIST DE VIAJE + EXPERIENCIAS IMPERDIBLES
+        // ------------------------------------------
+        const DEFAULT_CHECKLIST = [
+            { id: 'c1', text: 'Pasaportes vigentes y visas americanas (los 4 viajeros)', category: 'Documentos' },
+            { id: 'c2', text: 'Check-in online Avianca (PNR: BOY8F9) y pases de abordar descargados', category: 'Vuelo' },
+            { id: 'c3', text: 'Revisar medidas de artículo personal (Tarifa Light Avianca)', category: 'Vuelo' },
+            { id: 'c4', text: 'Confirmación de Airbnb North Bergen (1715 JFK Blvd) y clave de acceso de Claudia', category: 'Hospedaje' },
+            { id: 'c5', text: 'Entradas confirmadas para SUMMIT One Vanderbilt (31 Dic, 3:00 PM)', category: 'Entradas' },
+            { id: 'c6', text: 'Tarjetas sin comisión / Apple Pay o Google Pay activadas para Metro OMNY', category: 'Transporte' },
+            { id: 'c7', text: 'App NJ Transit descargada para boletos de bus North Bergen ↔ Port Authority', category: 'Transporte' },
+            { id: 'c8', text: 'Ropa térmica interior (camisetas y leggings) para temperaturas bajo cero', category: 'Invierno' },
+            { id: 'c9', text: 'Abrigo grueso, gorro, bufanda y guantes táctiles para tomar fotos', category: 'Invierno' },
+            { id: 'c10', text: 'Cargador portátil (power bank) — el frío descarga rápido los celulares', category: 'Tech' }
+        ];
+
+        const MUST_DO_EXPERIENCES = [
+            { id: 'm1', day: 'Jue 31 Dic', category: 'Caminata escénica', text: 'Cruzar el Brooklyn Bridge al amanecer' },
+            { id: 'm2', day: 'Jue 31 Dic', category: 'Fotografía icónica', text: 'Fotografiar el skyline desde DUMBO (Washington St)' },
+            { id: 'm3', day: 'Mié 30 Dic', category: 'Tradición navideña', text: 'Conocer el árbol de Navidad de Rockefeller Center' },
+            { id: 'm4', day: 'Mié 30 Dic', category: 'Mercado navideño', text: 'Recorrer Bryant Park y su Winter Village' },
+            { id: 'm5', day: 'Mié 30 Dic', category: 'Arquitectura histórica', text: 'Visitar Grand Central Terminal' },
+            { id: 'm6', day: 'Mié 30 Dic', category: 'Arquitectura gótica', text: "Conocer St. Patrick's Cathedral" },
+            { id: 'm7', day: 'Mié 30 Dic', category: 'Paseo urbano', text: 'Recorrer la Quinta Avenida' },
+            { id: 'm8', day: 'Mié 30 Dic', category: 'Tiendas emblemáticas', text: "Visitar Nintendo NY, Apple y M&M's World" },
+            { id: 'm9', day: 'Mié 30 Dic', category: 'Escenarios icónicos', text: 'Conocer Times Square y Central Perk (FRIENDS)' },
+            { id: 'm10', day: 'Jue 31 Dic', category: 'Mirador y Arte', text: 'Subir al SUMMIT One Vanderbilt al atardecer' },
+            { id: 'm11', day: 'Vie 1 Ene', category: 'Naturaleza y Cine', text: 'Recorrer Central Park y sus principales atractivos' },
+            { id: 'm12', day: 'Vie 1 Ene', category: 'Escenario de película', text: 'Fotografiar The Plaza Hotel (Home Alone 2)' },
+            { id: 'm13', day: 'Vie 1 Ene', category: 'Cultura y TV', text: 'Conocer las escalinatas de The Met (Gossip Girl)' },
+            { id: 'm14', day: 'Vie 1 Ene', category: 'Barrios con encanto', text: 'Recorrer West Village y Greenwich Village' },
+            { id: 'm15', day: 'Vie 1 Ene', category: 'Entretenimiento top', text: 'Disfrutar de un espectáculo de Broadway (TKTS)' },
+            { id: 'm16', day: 'Sáb 2 Ene', category: 'Monumento histórico', text: 'Visitar el Memorial y Museo del 11-S' },
+            { id: 'm17', day: 'Sáb 2 Ene', category: 'Distrito Financiero', text: 'Recorrer Wall Street y Charging Bull' },
+            { id: 'm18', day: 'Sáb 2 Ene', category: 'Vistas desde el agua', text: 'Tomar el Staten Island Ferry (Estatua Libertad)' },
+            { id: 'm19', day: 'Sáb y Dom', category: 'Miradores gratuitos', text: 'Disfrutar vistas de Manhattan desde Nueva Jersey' }
+        ];
+
+        // ------------------------------------------
+        // 4. MIRADORES NJ Y GUÍA DE COMPRAS POST-NAVIDAD
+        // ------------------------------------------
+        const NJ_VIEWPOINTS = [
+            { name: 'Exchange Place / Owen Grundy Park', location: 'Downtown Jersey City', view: 'Panorámica frontal directa de rascacielos y One WTC', bestTime: 'Atardecer y noche', tip: '1ª Recomendación. Mejor vista nocturna sin costo y de acceso directo frente al Hudson.' },
+            { name: 'Liberty State Park', location: '1 Audrey Zapp Dr, Jersey City', view: 'Manhattan, Estatua de la Libertad y Ellis Island', bestTime: 'Tarde antes de oscurecer (6 AM – 10 PM)', tip: 'Espacio abierto ideal para fotos de la silueta completa y monumento.' },
+            { name: 'Newport Waterfront Walkway', location: 'Newport, Jersey City', view: 'Paseo ribereño sobre el río Hudson hacia Midtown/Lower', bestTime: 'Tarde / Noche tranquila', tip: 'Paseo relajante cerca de cafeterías y centros de Jersey City.' }
+        ];
+
+        const SHOPPING_GUIDE = [
+            { store: 'Century 21', location: '22 Cortlandt St, Lower Manhattan', type: 'Outlet departamental', tax: 'Tax NY (<$110 ropa exenta)', tip: '1ª ELECCIÓN: Visitar el 2 de enero en Downtown Manhattan; excelentes descuentos.' },
+            { store: 'Marshalls', location: 'Chelsea / Manhattan', type: 'Tienda Off-Price', tax: 'Tax estándar según estado', tip: 'Oportunidades constantes en marcas reconocidas a precios muy rebajados.' },
+            { store: 'T.J. Maxx', location: 'Midtown / Downtown', type: 'Tienda Off-Price', tax: 'Tax estándar según estado', tip: 'Excelente surtido en belleza, accesorios de temporada y regalos.' },
+            { store: 'Nordstrom Rack', location: 'Herald Sq / Union Square', type: 'Outlet de moda', tax: 'Tax estándar NY', tip: 'El mejor lugar para calzado premium y abrigos de invierno de calidad.' },
+            { store: 'The Mills at Jersey Gardens', location: '651 Kapkowski Rd, Elizabeth, NJ', type: 'Outlet Mall techado', tax: '0% tax en Ropa y Calzado (NJ)', tip: 'Mall techado ideal con clima frío; gran variedad (Coach, MK, Nike, UGG).' },
+            { store: 'Woodbury Common Premium Outlets', location: 'Central Valley, NY', type: 'Outlet al aire libre', tax: 'Tax estándar NY', tip: '200+ tiendas de diseñador; solo si la prioridad #1 son marcas de ultralujo.' },
+            { store: 'Newport Centre Mall', location: '30 Mall Dr W, Jersey City, NJ', type: 'Mall urbano estándar', tax: '3.3% reducido NJ', tip: 'Compras rápidas y de conveniencia cerca del hospedaje (Zara, Macy’s, Sephora).' }
+        ];
+
+        // ------------------------------------------
+        // 5. PRESUPUESTOS EDITABLES (USD)
+        // ------------------------------------------
+        const DEFAULT_BUDGET = [
+            { id: 'b1', category: 'Vuelo Avianca Confirmado (BOY8F9)', desc: 'SAP ↔ JFK • 2 adultos • Tarifa Light (impuestos incluidos)', amount: 1105.74, paid: true },
+            { id: 'b2', category: 'Hospedaje North Bergen (50%)', desc: 'Home in North Bergen • Total $1,273.95 dividido entre 2 parejas (Ya pagado)', amount: 636.98, paid: true },
+            { id: 'b3', category: 'Combustible y Peajes TGU ↔ SAP (50%)', desc: 'Total L 1,500 (~$55.94 USD) dividido entre 2 parejas', amount: 27.97, paid: false },
+            { id: 'b4', category: 'Actividades Estimadas (CHAT GPT CES)', desc: 'Estimado base de la hoja CHAT GPT CES ($379 USD p/p • editable)', amount: 379.00, paid: false }
+        ];
+
+        const DEFAULT_BUDGET_DC = [
+            { id: 'dc0', category: 'Vuelo Confirmado David & Cesia', desc: 'SAP ↔ JFK • 2 adultos (Ya pagado)', amount: 1300.00, paid: true },
+            { id: 'dc1', category: 'Hospedaje North Bergen (50%)', desc: 'Home in North Bergen • Total $1,273.95 dividido entre 2 parejas (Ya pagado)', amount: 636.97, paid: true },
+            { id: 'dc2', category: 'Combustible y Peajes TGU ↔ SAP (50%)', desc: 'Total L 1,500 (~$55.94 USD) dividido entre 2 parejas', amount: 27.97, paid: false },
+            { id: 'dc3', category: 'Actividades Estimadas (CHAT GPT CES)', desc: 'Estimado base de la hoja CHAT GPT CES ($379 USD p/p • editable)', amount: 379.00, paid: false }
+        ];
+
+        const DEFAULT_EXPENSES = [
+            {
+                id: 'exp-flight-ev',
+                desc: 'Vuelo Avianca (PNR: BOY8F9) — Eduan & Velveth',
+                amount: 1105.74,
+                category: 'Vuelos',
+                payment: 'Credit Card',
+                payer: 'Eduan & Velveth',
+                date: 'Pagado • Pre-viaje'
+            },
+            {
+                id: 'exp-flight-dc',
+                desc: 'Vuelo — David & Cesia',
+                amount: 1300.00,
+                category: 'Vuelos',
+                payment: 'Credit Card',
+                payer: 'David & Cesia',
+                date: 'Pagado • Pre-viaje'
+            },
+            {
+                id: 'exp-stay-1',
+                desc: 'Hospedaje North Bergen (Home in North Bergen - 50%)',
+                amount: 636.98,
+                category: 'Hospedaje',
+                payment: 'Credit Card',
+                payer: 'Eduan & Velveth',
+                date: 'Pagado • Pre-viaje'
+            },
+            {
+                id: 'exp-stay-2',
+                desc: 'Hospedaje North Bergen (Home in North Bergen - 50%)',
+                amount: 636.97,
+                category: 'Hospedaje',
+                payment: 'Credit Card',
+                payer: 'David & Cesia',
+                date: 'Pagado • Pre-viaje'
+            }
+        ];
+
+        // ------------------------------------------
+        // 6. ESTADO GLOBAL Y LOCALSTORAGE ('ny_guide_v9')
+        // ------------------------------------------
+        const STORAGE_KEY = 'ny_guide_v9';
+        let state = {
+            activeTab: 'dia1',
+            completedActivities: {},
+            completedChecklist: {},
+            completedMustDo: {},
+            budgetItems: DEFAULT_BUDGET,
+            budgetItemsDC: DEFAULT_BUDGET_DC,
+            expenses: DEFAULT_EXPENSES
+        };
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    state.activeTab = parsed.activeTab || 'dia1';
+                    state.completedActivities = parsed.completedActivities || {};
+                    state.completedChecklist = parsed.completedChecklist || {};
+                    state.completedMustDo = parsed.completedMustDo || {};
+                    state.budgetItems = Array.isArray(parsed.budgetItems) && parsed.budgetItems.length > 0 ? parsed.budgetItems : DEFAULT_BUDGET;
+                    state.budgetItemsDC = Array.isArray(parsed.budgetItemsDC) && parsed.budgetItemsDC.length > 0 ? parsed.budgetItemsDC : DEFAULT_BUDGET_DC;
+                    state.expenses = Array.isArray(parsed.expenses) && parsed.expenses.length > 0 ? parsed.expenses : DEFAULT_EXPENSES;
+                }
+            } catch (e) {
+                console.warn('No se pudo leer localStorage:', e);
+            }
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            } catch (e) {
+                console.warn('No se pudo guardar en localStorage:', e);
+            }
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            toastMsg.textContent = msg;
+            toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+            }, 1800);
+        }
+
+        function getCategoryClasses(cat) {
+            switch (cat) {
+                case 'Logística/Vuelo': return 'bg-amber-100 text-amber-800 border-amber-200';
+                case 'Gastronomía': return 'bg-orange-100 text-orange-800 border-orange-200';
+                case 'Spot de Fotos': return 'bg-sky-100 text-sky-800 border-sky-200';
+                case 'Mirador': return 'bg-indigo-100 text-indigo-800 border-indigo-200';
+                case 'Bajo Techo': return 'bg-emerald-100 text-emerald-800 border-emerald-200';
+                case 'Cultura': return 'bg-teal-100 text-teal-800 border-teal-200';
+                default: return 'bg-slate-100 text-slate-700 border-slate-200';
+            }
+        }
+
+        function getTotalActivities() {
+            return ITINERARY.reduce((acc, d) => acc + d.activities.length, 0);
+        }
+
+        function updateProgressBar() {
+            const total = getTotalActivities();
+            const done = Object.values(state.completedActivities).filter(Boolean).length;
+            const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+            const bar = document.getElementById('progress-bar');
+            const txt = document.getElementById('progress-text');
+            if (bar) bar.style.width = `${pct}%`;
+            if (txt) txt.textContent = `${done} de ${total} completadas (${pct}%)`;
+        }
+
+        // ------------------------------------------
+        // 7. RENDERIZADO DE PESTAÑAS
+        // ------------------------------------------
+        function renderTabs() {
+            const container = document.getElementById('tabs-container');
+            const tabs = [
+                ...ITINERARY.map(d => ({ id: d.id, label: d.shortLabel })),
+                { id: 'logistica', label: 'Mapa y Logística' },
+                { id: 'checklist', label: 'Checklist & Presupuesto' },
+                { id: 'gastos', label: 'Gastos (Real vs Est.)' }
+            ];
+
+            container.innerHTML = tabs.map(t => {
+                const active = state.activeTab === t.id;
+                return `
+                    <button
+                        type="button"
+                        role="tab"
+                        aria-selected="${active}"
+                        onclick="switchTab('${t.id}')"
+                        class="shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 ${
+                            active
+                                ? 'bg-slate-900 text-white shadow-md shadow-slate-900/20'
+                                : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900'
+                        }"
+                    >
+                        ${t.label}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function switchTab(id) {
+            state.activeTab = id;
+            saveState();
+            renderTabs();
+            renderContent();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ------------------------------------------
+        // 8. RENDERIZADO DE CONTENIDO
+        // ------------------------------------------
+        function renderContent() {
+            const main = document.getElementById('main-content');
+            if (state.activeTab === 'logistica') {
+                main.innerHTML = renderLogisticsView();
+                return;
+            }
+            if (state.activeTab === 'checklist') {
+                main.innerHTML = renderChecklistAndBudgetView();
+                return;
+            }
+            if (state.activeTab === 'gastos') {
+                main.innerHTML = renderExpensesView();
+                return;
+            }
+            const day = ITINERARY.find(d => d.id === state.activeTab) || ITINERARY[0];
+            main.innerHTML = renderDayView(day);
+        }
+
+        function renderFlightBanner(type) {
+            const isOutbound = type === 'outbound';
+            return `
+                <div class="mb-5 bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-4 sm:p-5 shadow-sm">
+                    <div class="flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                        </div>
+                        <div class="flex-1 text-xs sm:text-sm">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="font-extrabold text-amber-950">${isOutbound ? 'Vuelo de Ida Confirmado' : 'Recordatorio de Vuelo de Regreso'}</span>
+                                <span class="px-2 py-0.5 rounded-md bg-amber-200/80 text-amber-900 font-bold text-xs">PNR: ${FLIGHT_INFO.pnr}</span>
+                            </div>
+                            <p class="text-amber-900 font-medium">${isOutbound ? FLIGHT_INFO.outbound : FLIGHT_INFO.inbound}</p>
+                            <p class="text-amber-800/90 text-xs mt-1">
+                                <strong>${FLIGHT_INFO.airline}</strong> • Tarifa Light • Total pagado (Eduan &amp; Velveth): ${FLIGHT_INFO.totalPaid}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderDayView(day) {
+            const completedCount = day.activities.filter(a => state.completedActivities[a.id]).length;
+            const totalCount = day.activities.length;
+            const pct = totalCount > 0 ? Math.round((completedCount / totalCount) * 100) : 0;
+
+            return `
+                <div class="mb-5 bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 px-2.5 py-1 rounded-lg border border-sky-100">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            ${day.zone}
+                        </span>
+                        <span class="text-xs font-bold text-slate-600">${completedCount}/${totalCount} listas (${pct}%)</span>
+                    </div>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">${day.label}: ${day.title}</h2>
+                    <p class="mt-1 text-sm text-slate-600">${day.subtitle}</p>
+                    <div class="mt-3 w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                        <div class="h-full bg-sky-500 rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+                    </div>
+                </div>
+
+                ${day.showFlightBanner ? renderFlightBanner(day.showFlightBanner) : ''}
+
+                <div class="space-y-4">
+                    ${day.activities.map(act => {
+                        const isDone = !!state.completedActivities[act.id];
+                        const catClass = getCategoryClasses(act.category);
+                        return `
+                            <article class="activity-card ${isDone ? 'completed' : ''} bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-sm hover:shadow-md">
+                                <div class="flex items-start justify-between gap-3">
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                                            <span class="inline-flex items-center gap-1 text-xs font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">
+                                                <svg class="w-3.5 h-3.5 text-amber-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                                ${act.time} (${act.duration})
+                                            </span>
+                                            <span class="inline-flex items-center text-xs font-semibold px-2.5 py-0.5 rounded-full border ${catClass}">
+                                                ${act.category}
+                                            </span>
+                                            <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-0.5 rounded-full border ${
+                                                act.indoor
+                                                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                                                    : 'bg-sky-50 text-sky-700 border-sky-200'
+                                            }">
+                                                ${act.indoor ? 'Bajo Techo' : 'Abierto (Frío)'}
+                                            </span>
+                                            ${act.cost ? `
+                                                <span class="inline-flex items-center text-xs font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">
+                                                    ${act.cost}
+                                                </span>
+                                            ` : ''}
+                                        </div>
+
+                                        <h3 class="activity-title text-lg font-bold text-slate-900 leading-snug">${act.name}</h3>
+                                        <div class="text-xs font-medium text-slate-500 mt-0.5">${act.zone} • ${act.address}</div>
+                                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">${act.description}</p>
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        onclick="toggleActivity('${act.id}')"
+                                        title="${isDone ? 'Marcar como pendiente' : 'Marcar como completada'}"
+                                        class="shrink-0 w-10 h-10 rounded-full flex items-center justify-center border-2 transition-all active:scale-95 ${
+                                            isDone
+                                                ? 'bg-sky-600 border-sky-600 text-white shadow-sm'
+                                                : 'bg-white border-slate-300 text-slate-300 hover:border-sky-500 hover:text-sky-500'
+                                        }"
+                                    >
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                    </button>
+                                </div>
+
+                                <div class="mt-3.5 pt-3 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                                    <div class="bg-slate-50 rounded-xl p-2.5 flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-sky-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                        <span><strong class="text-slate-800">Tip de foto:</strong> <span class="text-slate-600">${act.photoTip}</span></span>
+                                    </div>
+                                    <div class="bg-amber-50/70 rounded-xl p-2.5 flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span><strong class="text-amber-900">Logística:</strong> <span class="text-amber-800">${act.logistics}</span></span>
+                                    </div>
+                                    ${act.transit ? `
+                                        <div class="sm:col-span-2 bg-sky-50/80 border border-sky-100 rounded-xl p-2.5 flex flex-wrap items-center justify-between gap-2">
+                                            <div class="flex items-start gap-2 min-w-0">
+                                                <svg class="w-4 h-4 text-sky-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                                                <span class="text-slate-700"><strong class="text-sky-900">Cómo moverse:</strong> ${act.transit}</span>
+                                            </div>
+                                            <div class="flex items-center gap-1.5 shrink-0">
+                                                <span class="px-2 py-0.5 rounded-md bg-white border border-sky-200 text-sky-800 font-semibold">${act.transitTime}</span>
+                                                <span class="px-2 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold">${act.transitCost}</span>
+                                            </div>
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            </article>
+                        `;
+                    }).join('')}
+                </div>
+
+                ${day.walkingSummary ? `
+                    <div class="mt-6 bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 rounded-2xl p-4 sm:p-5 shadow-sm">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <h3 class="text-sm sm:text-base font-extrabold text-emerald-950 flex items-center gap-2">
+                                <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                                Estimado de caminata del día
+                            </h3>
+                            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-white text-emerald-800 border border-emerald-200">
+                                Nivel: ${day.walkingSummary.level}
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-center sm:text-left">
+                            <div class="bg-white/90 border border-emerald-100 rounded-xl p-3">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Distancia</div>
+                                <div class="text-sm sm:text-base font-extrabold text-slate-900 mt-0.5">${day.walkingSummary.distance}</div>
+                            </div>
+                            <div class="bg-white/90 border border-emerald-100 rounded-xl p-3">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Pasos aprox.</div>
+                                <div class="text-sm sm:text-base font-extrabold text-slate-900 mt-0.5">${day.walkingSummary.steps}</div>
+                            </div>
+                            <div class="bg-white/90 border border-emerald-100 rounded-xl p-3">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Tiempo caminando</div>
+                                <div class="text-sm sm:text-base font-extrabold text-slate-900 mt-0.5">${day.walkingSummary.time}</div>
+                            </div>
+                        </div>
+                        <p class="mt-2.5 text-xs text-emerald-900/90">${day.walkingSummary.note}</p>
+                    </div>
+                ` : ''}
+            `;
+        }
+
+        function toggleActivity(id) {
+            state.completedActivities[id] = !state.completedActivities[id];
+            saveState();
+            updateProgressBar();
+            renderContent();
+            showToast(state.completedActivities[id] ? 'Actividad completada' : 'Marcada como pendiente');
+        }
+
+        // ------------------------------------------
+        // 9. VISTA: MAPA Y LOGÍSTICA
+        // ------------------------------------------
+        function renderLogisticsView() {
+            return `
+                <div class="space-y-5">
+                    <!-- Bloque de Vuelo -->
+                    <section class="bg-white border border-amber-200 rounded-2xl p-5 shadow-sm">
+                        <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+                            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
+                                <svg class="w-5 h-5 text-amber-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                                Detalles de Vuelo Confirmados
+                            </h2>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-extrabold border border-amber-300">
+                                Avianca • PNR ${FLIGHT_INFO.pnr}
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Ida</div>
+                                <div class="font-semibold text-slate-900">${FLIGHT_INFO.outbound}</div>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Regreso</div>
+                                <div class="font-semibold text-slate-900">${FLIGHT_INFO.inbound}</div>
+                            </div>
+                        </div>
+                        <div class="mt-3 text-xs sm:text-sm text-slate-600 space-y-1">
+                            <p><strong>Pasajeros:</strong> ${FLIGHT_INFO.passengers}</p>
+                            <p><strong>Tarifa:</strong> ${FLIGHT_INFO.fare}</p>
+                            <p><strong>Total pagado:</strong> <span class="font-bold text-emerald-700">${FLIGHT_INFO.totalPaid}</span></p>
+                        </div>
+                    </section>
+
+                    <!-- Bloque de Hospedaje -->
+                    <section class="bg-white border border-sky-200 rounded-2xl p-5 shadow-sm">
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2 mb-3">
+                            <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                            Hospedaje Base Confirmado
+                        </h2>
+                        <div class="bg-sky-50 border border-sky-100 rounded-xl p-4 text-sm text-sky-950">
+                            <div class="font-bold text-base">${STAY_INFO.name} (Anfitriona: ${STAY_INFO.host})</div>
+                            <div class="mt-1 font-medium">${STAY_INFO.address}</div>
+                            <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                                <div class="bg-white rounded-lg p-2.5 border border-sky-100"><strong>Check-in:</strong> ${STAY_INFO.checkIn}</div>
+                                <div class="bg-white rounded-lg p-2.5 border border-sky-100"><strong>Checkout:</strong> ${STAY_INFO.checkOut}</div>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-xs text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                            <strong>Nota:</strong> ${STAY_INFO.note}
+                        </p>
+                    </section>
+
+                    <!-- Miradores Gratuitos desde NJ -->
+                    <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-3">Miradores Gratuitos del Skyline desde NJ</h2>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                <thead>
+                                    <tr class="border-b border-slate-200 text-slate-500">
+                                        <th class="py-2 pr-3 font-bold">Mirador</th>
+                                        <th class="py-2 pr-3 font-bold">Ubicación</th>
+                                        <th class="py-2 pr-3 font-bold">Momento</th>
+                                        <th class="py-2 font-bold">Recomendación</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100">
+                                    ${NJ_VIEWPOINTS.map(v => `
+                                        <tr>
+                                            <td class="py-3 pr-3 font-bold text-slate-900">${v.name}</td>
+                                            <td class="py-3 pr-3 text-slate-600">${v.location}</td>
+                                            <td class="py-3 pr-3 text-sky-700 font-semibold">${v.bestTime}</td>
+                                            <td class="py-3 text-slate-600">${v.tip}</td>
+                                        </tr>
+                                    `).join('')}
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Guía Estratégica de Compras Post-Navidad -->
+                    <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-3">Guía Estratégica de Compras Post-Navidad</h2>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                <thead>
+                                    <tr class="border-b border-slate-200 text-slate-500">
+                                        <th class="py-2 pr-3 font-bold">Centro / Tienda</th>
+                                        <th class="py-2 pr-3 font-bold">Formato</th>
+                                        <th class="py-2 pr-3 font-bold">Impuesto / Tax</th>
+                                        <th class="py-2 font-bold">Estrategia</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100">
+                                    ${SHOPPING_GUIDE.map(s => `
+                                        <tr>
+                                            <td class="py-3 pr-3">
+                                                <div class="font-bold text-slate-900">${s.store}</div>
+                                                <div class="text-[11px] text-slate-500">${s.location}</div>
+                                            </td>
+                                            <td class="py-3 pr-3 text-slate-600">${s.type}</td>
+                                            <td class="py-3 pr-3 font-semibold text-emerald-700">${s.tax}</td>
+                                            <td class="py-3 text-slate-600">${s.tip}</td>
+                                        </tr>
+                                    `).join('')}
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Cómo compartir, editar en grupo y conectar calendarios -->
+                    <section class="bg-gradient-to-br from-slate-900 to-sky-950 text-white rounded-2xl p-5 shadow-sm">
+                        <h2 class="text-lg sm:text-xl font-extrabold mb-2 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            Compartir con David &amp; Cesia (Publicar y Calendario)
+                        </h2>
+                        <ol class="space-y-2.5 text-xs sm:text-sm text-slate-200 list-decimal list-inside">
+                            <li><strong class="text-white">Publicar gratis en 1 minuto (Netlify Drop):</strong> Entra a <span class="text-sky-300 font-semibold">app.netlify.com/drop</span> desde tu computadora, arrastra este archivo <code class="bg-white/10 px-1.5 py-0.5 rounded">guia-nueva-york-invierno.html</code> y te dará un link privado para abrirlo en el celular de los 4.</li>
+                            <li><strong class="text-white">Conectar a Google / Apple Calendar:</strong> Toca el botón amarillo <span class="text-amber-300 font-semibold">«Descargar Calendario (.ics)»</span> en el encabezado y ábrelo en tu teléfono. Se importarán las actividades de los 6 días con dirección y notas.</li>
+                            <li><strong class="text-white">Sincronizar gastos y checklist:</strong> Si alguien registra gastos nuevos, toca <span class="text-sky-300 font-semibold">«Exportar respaldo (.json)»</span>, mándalo al grupo de WhatsApp y los demás tocan <span class="text-sky-300 font-semibold">«Importar respaldo»</span>.</li>
+                        </ol>
+                    </section>
+                </div>
+            `;
+        }
+
+        function toggleChecklist(id) {
+            state.completedChecklist[id] = !state.completedChecklist[id];
+            saveState();
+            renderContent();
+        }
+
+        function toggleMustDo(id) {
+            state.completedMustDo[id] = !state.completedMustDo[id];
+            saveState();
+            renderContent();
+        }
+
+        function toggleBudgetPaid(idx, group) {
+            const list = group === 'dc' ? state.budgetItemsDC : state.budgetItems;
+            list[idx].paid = !list[idx].paid;
+            saveState();
+            renderContent();
+        }
+
+        function updateBudgetAmount(idx, val, group) {
+            const num = parseFloat(val);
+            const list = group === 'dc' ? state.budgetItemsDC : state.budgetItems;
+            list[idx].amount = isNaN(num) || num < 0 ? 0 : num;
+            saveState();
+            renderContent();
+            showToast('Presupuesto actualizado');
+        }
+
+        // ------------------------------------------
+        // 11. VISTA: GASTOS REALES VS ESTIMADO
+        // ------------------------------------------
+        const EXPENSE_CATEGORIES = ['Comida', 'Transporte', 'Actividades', 'Compras', 'Vuelos', 'Hospedaje', 'Otros'];
+        const PAYMENT_METHODS = ['Cash / Efectivo', 'Credit Card', 'Debit Card'];
+
+        function getPaymentBadgeClasses(method) {
+            if (method === 'Cash / Efectivo') return 'bg-emerald-50 text-emerald-700 border-emerald-200';
+            if (method === 'Credit Card') return 'bg-indigo-50 text-indigo-700 border-indigo-200';
+            return 'bg-sky-50 text-sky-700 border-sky-200';
+        }
+
+        function renderExpensesView() {
+            const estEV = state.budgetItems.reduce((sum, i) => sum + (Number(i.amount) || 0), 0);
+            const estDC = state.budgetItemsDC.reduce((sum, i) => sum + (Number(i.amount) || 0), 0);
+            const totalEst = estEV + estDC;
+
+            const totalActual = state.expenses.reduce((sum, e) => sum + (Number(e.amount) || 0), 0);
+            const actualEV = state.expenses.reduce((sum, e) => {
+                if (e.payer === 'Eduan & Velveth') return sum + (Number(e.amount) || 0);
+                if (e.payer === 'Compartido (50/50)') return sum + (Number(e.amount) || 0) / 2;
+                return sum;
+            }, 0);
+            const actualDC = state.expenses.reduce((sum, e) => {
+                if (e.payer === 'David & Cesia') return sum + (Number(e.amount) || 0);
+                if (e.payer === 'Compartido (50/50)') return sum + (Number(e.amount) || 0) / 2;
+                return sum;
+            }, 0);
+
+            const diff = totalEst - totalActual;
+            const pctUsed = totalEst > 0 ? Math.min(100, Math.round((totalActual / totalEst) * 100)) : 0;
+
+            const byPayment = PAYMENT_METHODS.map(m => ({
+                method: m,
+                total: state.expenses.filter(e => e.payment === m).reduce((s, e) => s + (Number(e.amount) || 0), 0)
+            }));
+
+            const fmt = (n) => '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            return `
+                <div class="space-y-6">
+                    <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                            <div>
+                                <h2 class="text-xl font-extrabold text-slate-900">Control de Gastos: Actual vs Estimado</h2>
+                                <p class="text-xs sm:text-sm text-slate-500">Se compara automáticamente con ambas hojas de presupuesto.</p>
+                            </div>
+                            <span class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-bold ${
+                                diff >= 0 ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-rose-50 text-rose-700 border border-rose-200'
+                            }">
+                                ${diff >= 0 ? `Disponible: ${fmt(diff)}` : `Excedido: ${fmt(Math.abs(diff))}`}
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+                            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Estimado Total (4)</div>
+                                <div class="text-xl font-extrabold text-slate-900 mt-0.5">${fmt(totalEst)}</div>
+                                <div class="text-[11px] text-slate-500 mt-1">E&amp;V: ${fmt(estEV)} • D&amp;C: ${fmt(estDC)}</div>
+                            </div>
+                            <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Gasto Real Acumulado</div>
+                                <div class="text-xl font-extrabold text-sky-900 mt-0.5">${fmt(totalActual)}</div>
+                                <div class="text-[11px] text-sky-700 mt-1">E&amp;V: ${fmt(actualEV)} • D&amp;C: ${fmt(actualDC)}</div>
+                            </div>
+                            <div class="${diff >= 0 ? 'bg-emerald-50 border-emerald-200' : 'bg-rose-50 border-rose-200'} border rounded-xl p-3.5">
+                                <div class="text-[11px] font-bold uppercase tracking-wider ${diff >= 0 ? 'text-emerald-700' : 'text-rose-700'}">Diferencia</div>
+                                <div class="text-xl font-extrabold ${diff >= 0 ? 'text-emerald-900' : 'text-rose-900'} mt-0.5">${diff >= 0 ? '+' : '-'}${fmt(Math.abs(diff))}</div>
+                                <div class="text-[11px] ${diff >= 0 ? 'text-emerald-700' : 'text-rose-700'} mt-1">${pctUsed}% del presupuesto usado</div>
+                            </div>
+                        </div>
+
+                        <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mb-4">
+                            <div class="h-full ${diff >= 0 ? 'bg-gradient-to-r from-sky-500 to-emerald-500' : 'bg-rose-500'} rounded-full transition-all duration-300" style="width: ${pctUsed}%"></div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            ${byPayment.map(p => `
+                                <div class="rounded-xl border p-2.5 ${getPaymentBadgeClasses(p.method)}">
+                                    <div class="text-[11px] font-bold truncate">${p.method}</div>
+                                    <div class="text-sm sm:text-base font-extrabold mt-0.5">${fmt(p.total)}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </section>
+
+                    <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-extrabold text-slate-900 mb-3">Registrar Nuevo Gasto</h3>
+                        <form onsubmit="addExpense(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="sm:col-span-2">
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Descripción / Lugar</label>
+                                <input id="exp-desc" type="text" required placeholder="Ej: Pizza en Midtown, Uber a North Bergen..." class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Monto (USD)</label>
+                                <input id="exp-amount" type="number" min="0.01" step="0.01" required placeholder="0.00" class="w-full px-3 py-2 text-sm font-bold bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Categoría</label>
+                                <select id="exp-category" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500">
+                                    ${EXPENSE_CATEGORIES.map(c => `<option value="${c}">${c}</option>`).join('')}
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Método de pago</label>
+                                <select id="exp-payment" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500">
+                                    ${PAYMENT_METHODS.map(m => `<option value="${m}">${m}</option>`).join('')}
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">¿Quién pagó?</label>
+                                <select id="exp-payer" class="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500">
+                                    <option value="Eduan & Velveth">Eduan &amp; Velveth</option>
+                                    <option value="David & Cesia">David &amp; Cesia</option>
+                                    <option value="Compartido (50/50)">Compartido (50/50)</option>
+                                </select>
+                            </div>
+                            <div class="sm:col-span-2 pt-1">
+                                <button type="submit" class="w-full sm:w-auto px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold rounded-xl shadow-sm transition-all active:scale-95">
+                                    + Agregar gasto
+                                </button>
+                            </div>
+                        </form>
+                    </section>
+
+                    <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                        <h3 class="text-lg font-extrabold text-slate-900 mb-3">Historial de Gastos (${state.expenses.length})</h3>
+                        <div class="space-y-2.5">
+                            ${state.expenses.map(exp => `
+                                <div class="flex items-start justify-between gap-3 p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+                                    <div class="min-w-0 flex-1">
+                                        <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                                            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-white border border-slate-200 text-slate-700">${exp.category}</span>
+                                            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full border ${getPaymentBadgeClasses(exp.payment)}">${exp.payment}</span>
+                                            <span class="text-[11px] font-semibold text-slate-500">• ${exp.payer}</span>
+                                        </div>
+                                        <div class="text-sm font-bold text-slate-900 truncate">${exp.desc}</div>
+                                        <div class="text-[11px] text-slate-400 mt-0.5">${exp.date || ''}</div>
+                                    </div>
+                                    <div class="flex items-center gap-2 shrink-0">
+                                        <span class="text-base font-extrabold text-slate-900">${fmt(Number(exp.amount) || 0)}</span>
+                                        <button type="button" onclick="deleteExpense('${exp.id}')" title="Eliminar gasto" class="p-1.5 text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-lg transition-colors">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </section>
+                </div>
+            `;
+        }
+
+        function addExpense(event) {
+            event.preventDefault();
+            const desc = (document.getElementById('exp-desc').value || '').trim();
+            const amount = parseFloat(document.getElementById('exp-amount').value);
+            if (!desc || isNaN(amount) || amount <= 0) return;
+
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('es-ES', { day: '2-digit', month: 'short' }) + ' • ' + now.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
+
+            state.expenses.unshift({
+                id: 'exp-' + Date.now(),
+                desc,
+                amount,
+                category: document.getElementById('exp-category').value,
+                payment: document.getElementById('exp-payment').value,
+                payer: document.getElementById('exp-payer').value,
+                date: dateStr
+            });
+
+            saveState();
+            renderContent();
+            showToast('Gasto registrado');
+        }
+
+        function deleteExpense(id) {
+            state.expenses = state.expenses.filter(e => e.id !== id);
+            saveState();
+            renderContent();
+            showToast('Gasto eliminado');
+        }
+
+        // ------------------------------------------
+        // 11.5 EXPORTAR CALENDARIO (.ICS) Y RESPALDO (.JSON)
+        // ------------------------------------------
+        const DAY_DATES = {
+            dia1: '20261229',
+            dia2: '20261230',
+            dia3: '20261231',
+            dia4: '20270101',
+            dia5: '20270102',
+            dia6: '20270103'
+        };
+
+        function parseStartTimeTo24h(timeStr) {
+            // Extrae la primera hora ej. "09:20 – 09:40 AM" o "07:30 PM"
+            const match = String(timeStr || '').match(/(\d{1,2}):(\d{2})\s*(AM|PM)?/i);
+            if (!match) return { hour: 9, min: 0 };
+            let hour = parseInt(match[1], 10);
+            const min = parseInt(match[2], 10);
+            let meridiem = match[3] ? match[3].toUpperCase() : null;
+            if (!meridiem) {
+                if (/PM/i.test(timeStr)) meridiem = 'PM';
+                else if (/AM/i.test(timeStr)) meridiem = 'AM';
+            }
+            if (meridiem === 'PM' && hour < 12) hour += 12;
+            if (meridiem === 'AM' && hour === 12) hour = 0;
+            return { hour, min };
+        }
+
+        function pad2(n) {
+            return String(n).padStart(2, '0');
+        }
+
+        function escapeICS(str) {
+            return String(str || '')
+                .replace(/\\/g, '\\\\')
+                .replace(/\n/g, '\\n')
+                .replace(/,/g, '\\,')
+                .replace(/;/g, '\\;');
+        }
+
+        function exportToCalendarICS() {
+            const lines = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Guia NY Invierno 2026-2027//ES',
+                'CALSCALE:GREGORIAN',
+                'METHOD:PUBLISH',
+                'X-WR-CALNAME:Nueva York Invierno 2026-2027'
+            ];
+
+            ITINERARY.forEach(day => {
+                const dateStr = DAY_DATES[day.id] || '20261230';
+                day.activities.forEach(act => {
+                    const { hour, min } = parseStartTimeTo24h(act.time);
+                    const startH = pad2(hour);
+                    const startM = pad2(min);
+
+                    // Duración por defecto: 1 hora
+                    const endDateObj = new Date(
+                        parseInt(dateStr.slice(0, 4), 10),
+                        parseInt(dateStr.slice(4, 6), 10) - 1,
+                        parseInt(dateStr.slice(6, 8), 10),
+                        hour + 1,
+                        min
+                    );
+                    const endDateStr = `${endDateObj.getFullYear()}${pad2(endDateObj.getMonth() + 1)}${pad2(endDateObj.getDate())}`;
+                    const endH = pad2(endDateObj.getHours());
+                    const endM = pad2(endDateObj.getMinutes());
+
+                    const desc = `${act.description}\nCosto: ${act.cost || 'N/A'}\nLogística: ${act.logistics || ''}\nCómo moverse: ${act.transit || ''}`;
+
+                    lines.push('BEGIN:VEVENT');
+                    lines.push(`UID:${act.id}@ny-invierno-2026-2027`);
+                    lines.push(`DTSTART:${dateStr}T${startH}${startM}00`);
+                    lines.push(`DTEND:${endDateStr}T${endH}${endM}00`);
+                    lines.push(`SUMMARY:${escapeICS(act.name)}`);
+                    lines.push(`LOCATION:${escapeICS(act.address || act.zone)}`);
+                    lines.push(`DESCRIPTION:${escapeICS(desc)}`);
+                    lines.push('END:VEVENT');
+                });
+            });
+
+            lines.push('END:VCALENDAR');
+            const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'nueva-york-invierno-2026-2027.ics';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('Calendario (.ics) descargado');
+        }
+
+        function exportStateJSON() {
+            const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'respaldo-viaje-ny-2026-2027.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('Respaldo (.json) exportado');
+        }
+
+        function importStateJSON(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const parsed = JSON.parse(e.target.result);
+                    if (parsed && typeof parsed === 'object') {
+                        state.completedActivities = parsed.completedActivities || state.completedActivities;
+                        state.completedChecklist = parsed.completedChecklist || state.completedChecklist;
+                        state.completedMustDo = parsed.completedMustDo || state.completedMustDo;
+                        if (Array.isArray(parsed.budgetItems)) state.budgetItems = parsed.budgetItems;
+                        if (Array.isArray(parsed.budgetItemsDC)) state.budgetItemsDC = parsed.budgetItemsDC;
+                        if (Array.isArray(parsed.expenses)) state.expenses = parsed.expenses;
+                        saveState();
+                        renderTabs();
+                        renderContent();
+                        updateProgressBar();
+                        showToast('Respaldo importado con éxito');
+                    }
+                } catch (err) {
+                    showToast('Archivo JSON inválido');
+                }
+            };
+            reader.readAsText(file);
+            event.target.value = '';
+        }
+
+        // ------------------------------------------
+        // 12. INICIALIZACIÓN
+        // ------------------------------------------
+        window.addEventListener('DOMContentLoaded', () => {
+            loadState();
+            renderTabs();
+            renderContent();
+            updateProgressBar();
+        });
+    </script>
+</body>
+</html>
